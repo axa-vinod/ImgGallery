@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Image Gallery</h1>
+        <p>Explore stunning photography collections</p>
+    </header>
+
+    <main class="container">
+
+        <div class="featured-image-container">
+            <img id="mainImage" alt="Featured Image">
+            <div class="image-info">
+                <h2 id="imageTitle"></h2>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="prevBtn">❮ Previous</button>
+            <button id="nextBtn">Next ❯</button>
+        </div>
+
+        <div id="gallery" class="gallery"></div>
+
+    </main>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span id="closeBtn">&times;</span>
+        <img id="lightboxImg" alt="Preview">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
